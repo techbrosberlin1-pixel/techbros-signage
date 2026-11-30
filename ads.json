@@ -1,8 +1,23 @@
 {
- "generated": "2026-11-29T18:24:38+00:00",
+ "generated": "2026-11-30T23:01:21+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 45,
  "ads": [
+  {
+   "id": "3557212156",
+   "t": "iPhone 16 Pro Max 256GB ⭐ Sehr guter Zustand ⭐ OVP ⭐",
+   "p": "649 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d624181-34bd-4240-9e9e-682f5c626147?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d624181-34bd-4240-9e9e-682f5c626147?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c64d9dac-6e65-48d0-b9be-6a93f8418907?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46b5a629-38c7-40cf-83d0-bf8f529d5b08?rule=$_59.AUTO"
+   ],
+   "ts": "2026-11-30",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 12:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-16-pro-max-256gb-sehr-guter-zustand-ovp-/3557212156-173-3409"
+  },
   {
    "id": "3526473270",
    "t": "⭐️ SAMSUNG GALAXY WATCH6 CLASSIC 47MM ⭐️ NEU & VERSIEGELT ⭐️",
@@ -15,7 +30,7 @@
    ],
    "ts": "2026-11-28",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:07",
+   "d": "28.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-galaxy-watch6-classic-47mm-neu-versiegelt-/3526473270-405-3409"
   },
   {
@@ -30,7 +45,7 @@
    ],
    "ts": "2026-11-28",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 13:05",
+   "d": "28.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/captiva-gaming-pc-rtx-4090-ryzen-9-5950x-32gb-2tb-wie-neu/3584634167-228-3409"
   },
   {
@@ -651,21 +666,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-insta360-x6-essentials-bundle-neu-versiegelt-/3528806304-245-3409",
    "p_alt": "749 €",
    "p_seit": "2026-11-10"
-  },
-  {
-   "id": "3557212156",
-   "t": "iPhone 16 Pro Max 256GB ⭐ Sehr guter Zustand ⭐ OVP ⭐",
-   "p": "649 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d624181-34bd-4240-9e9e-682f5c626147?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d624181-34bd-4240-9e9e-682f5c626147?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c64d9dac-6e65-48d0-b9be-6a93f8418907?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46b5a629-38c7-40cf-83d0-bf8f529d5b08?rule=$_59.AUTO"
-   ],
-   "ts": "2026-10-31",
-   "loc": "12099 Tempelhof",
-   "d": "31.10.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-16-pro-max-256gb-sehr-guter-zustand-ovp-/3557212156-173-3409"
   }
  ]
 }
