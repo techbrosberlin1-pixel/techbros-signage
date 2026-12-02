@@ -1,8 +1,53 @@
 {
- "generated": "2026-11-30T23:01:21+00:00",
+ "generated": "2026-12-02T07:24:29+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 45,
+ "count": 43,
  "ads": [
+  {
+   "id": "3528806304",
+   "t": "⭐️ TOP ANGEBOT ⭐️ INSTA360 X6 ESSENTIALS-BUNDLE NEU VERSIEGELT ⭐️",
+   "p": "699 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef4ea00-595b-4148-90b8-d5e1af9bd453?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef4ea00-595b-4148-90b8-d5e1af9bd453?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb577c76-a3c7-4b68-aaa5-4e83ffa24042?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec40c20f-3cfc-4008-9e74-e3647e91f1e3?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-01",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 18:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-insta360-x6-essentials-bundle-neu-versiegelt-/3528806304-245-3409"
+  },
+  {
+   "id": "3587833898",
+   "t": "⭐ iPhone 14 Pro Max 256GB | Lila | 83% Akku",
+   "p": "449 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccc0c617-371f-4096-a3cf-e20efd610239?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccc0c617-371f-4096-a3cf-e20efd610239?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2390a7b-0b8d-4693-948e-368d111c6d24?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/5954d205-4a59-4bb9-b327-29f4524b69fd?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-01",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 17:36",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-14-pro-max-256gb-lila-83-akku/3587833898-173-3409"
+  },
+  {
+   "id": "3587735057",
+   "t": "Samsung Odyssey OLED G6 S27DG600SU 27 Zoll QHD 360Hz Top Zustand",
+   "p": "399 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34ea1b08-7b33-40f0-8b66-e6dd6394256b?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34ea1b08-7b33-40f0-8b66-e6dd6394256b?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59aa97c1-eeab-452c-aa91-1475c7996f28?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6bbe0370-6b8f-4ab5-800a-baff6a47e84c?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-01",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 16:02",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/samsung-odyssey-oled-g6-s27dg600su-27-zoll-qhd-360hz-top-zustand/3587735057-225-3409"
+  },
   {
    "id": "3557212156",
    "t": "iPhone 16 Pro Max 256GB ⭐ Sehr guter Zustand ⭐ OVP ⭐",
@@ -15,7 +60,7 @@
    ],
    "ts": "2026-11-30",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 12:08",
+   "d": "30.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-16-pro-max-256gb-sehr-guter-zustand-ovp-/3557212156-173-3409"
   },
   {
@@ -51,7 +96,7 @@
   {
    "id": "3554927971",
    "t": "⭐ 2x Pioneer DJ CDJ-2000NXS ⭐ mit Transport-Case ⭐",
-   "p": "2.049 €",
+   "p": "1.899 €",
    "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
    "imgs": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
@@ -61,7 +106,9 @@
    "ts": "2026-11-27",
    "loc": "12099 Tempelhof",
    "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409",
+   "p_alt": "2.049 €",
+   "p_seit": "2026-12-02"
   },
   {
    "id": "3497963217",
@@ -116,36 +163,6 @@
    "loc": "12099 Tempelhof",
    "d": "27.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-faire-preise-fuer-iphone-17-16-15-14-pro-max/3497960027-173-3409"
-  },
-  {
-   "id": "3554879225",
-   "t": "⚡ ACER Predator Orion 3000 | i5-14400F | RTX 4060 | 16GB | 512 ⚡",
-   "p": "729 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/bac71421-5789-4499-90e4-a866b79ce5bd?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/bac71421-5789-4499-90e4-a866b79ce5bd?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09d39bfe-c834-4346-9ad9-8c2d1bf3d329?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62b60cbd-d4bc-4adb-a505-47b26b8341ba?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-acer-predator-orion-3000-i5-14400f-rtx-4060-16gb-512-/3554879225-228-3409"
-  },
-  {
-   "id": "3554091252",
-   "t": "Apple MacBook Pro 14″ M5 16GB 512GB OVP | Apple-Schutz 02/27",
-   "p": "1.449 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a5b7e5-c7d6-4605-b445-58f9068d2688?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/77a5b7e5-c7d6-4605-b445-58f9068d2688?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b1e00c2a-81e2-4e84-8373-a25a58a4fb48?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/6637861f-d608-4e37-b10c-bc1a03a142c0?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-26",
-   "loc": "12099 Tempelhof",
-   "d": "26.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-pro-14-m5-16gb-512gb-ovp-apple-schutz-02-27/3554091252-278-3409"
   },
   {
    "id": "3523720745",
@@ -257,7 +274,7 @@
   {
    "id": "3549333303",
    "t": "⭐ NVIDIA RTX A4000 16GB DDR6 4x DP Grafikkarte",
-   "p": "999 €",
+   "p": "949 €",
    "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cafa6f4a-42b1-4a16-8240-12af95833430?rule=$_59.AUTO",
    "imgs": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cafa6f4a-42b1-4a16-8240-12af95833430?rule=$_59.AUTO",
@@ -267,7 +284,9 @@
    "ts": "2026-11-22",
    "loc": "12099 Tempelhof",
    "d": "22.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-nvidia-rtx-a4000-16gb-ddr6-4x-dp-grafikkarte/3549333303-225-3409"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-nvidia-rtx-a4000-16gb-ddr6-4x-dp-grafikkarte/3549333303-225-3409",
+   "p_alt": "999 €",
+   "p_seit": "2026-12-02"
   },
   {
    "id": "3467798668",
@@ -474,21 +493,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
   },
   {
-   "id": "3574618769",
-   "t": "⭐ iPhone 16 Pro Max 256 GB Titan Weiß | OVP | 94 % Akku",
-   "p": "649 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb83783d-11e6-4e59-aba0-92872cc47170?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb83783d-11e6-4e59-aba0-92872cc47170?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9ee93d86-40f9-43d5-86d7-4a527e63e876?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/820c5e7f-58a1-4a96-b88c-7286ef3bf490?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-17",
-   "loc": "12099 Tempelhof",
-   "d": "17.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-16-pro-max-256-gb-titan-weiss-ovp-94-akku/3574618769-173-3409"
-  },
-  {
    "id": "3573020173",
    "t": "⭐ TOP ANGEBOT ⭐ GIGABYTE G5 KF5 2024 ⭐ RTX 4060 ⭐",
    "p": "779 €",
@@ -564,21 +568,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/-corsair-icue-link-h150i-lcd-360-mm-aio-wasserkuehlung-lcd/3484559555-225-3409"
   },
   {
-   "id": "3536739477",
-   "t": "Sony PlayStation Portal Remote Player PS5 Weiß ⭐ Ohne OVP",
-   "p": "179 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a59a731b-240e-4721-8af5-b61b7257cc90?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a59a731b-240e-4721-8af5-b61b7257cc90?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e9e64e2-43bf-4394-9745-46a4c1d9c543?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4772ba1-3f48-4675-9168-a574a67f8e63?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-09",
-   "loc": "12099 Tempelhof",
-   "d": "09.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-portal-remote-player-ps5-weiss-ohne-ovp/3536739477-279-3409"
-  },
-  {
    "id": "3508870906",
    "t": "iPhone Ankauf Berlin – Sofort Bargeld!",
    "p": "1.111 € VB",
@@ -595,17 +584,19 @@
   {
    "id": "3535403405",
    "t": "Denon DJ PRIME 4 ⭐ 4-Deck DJ System + Magma Case & Decksaver",
-   "p": "1.599 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d8dbb48-aca4-4729-9760-e4db9c5c3fe3?rule=$_59.AUTO",
+   "p": "1.499 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/4712341b-9e4c-407b-845f-f1277b9e615c?rule=$_59.AUTO",
    "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d8dbb48-aca4-4729-9760-e4db9c5c3fe3?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/4712341b-9e4c-407b-845f-f1277b9e615c?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4e464c69-14c0-4d7f-a76b-8ba81e9c396a?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/03a06ed2-f1a7-4150-89df-dfa5cf9386cf?rule=$_59.AUTO"
    ],
    "ts": "2026-11-08",
    "loc": "12099 Tempelhof",
    "d": "08.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/denon-dj-prime-4-4-deck-dj-system-magma-case-decksaver/3535403405-172-3409"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/denon-dj-prime-4-4-deck-dj-system-magma-case-decksaver/3535403405-172-3409",
+   "p_alt": "1.599 €",
+   "p_seit": "2026-12-02"
   },
   {
    "id": "3564360957",
@@ -649,23 +640,6 @@
    "loc": "12099 Tempelhof",
    "d": "02.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/grafikkarten-ankauf-berlin-gpu-verkaufen-sofort-bargeld/3502131017-225-3409"
-  },
-  {
-   "id": "3528806304",
-   "t": "⭐️ TOP ANGEBOT ⭐️ INSTA360 X6 ESSENTIALS-BUNDLE NEU VERSIEGELT ⭐️",
-   "p": "699 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef4ea00-595b-4148-90b8-d5e1af9bd453?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ef4ea00-595b-4148-90b8-d5e1af9bd453?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb577c76-a3c7-4b68-aaa5-4e83ffa24042?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec40c20f-3cfc-4008-9e74-e3647e91f1e3?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-01",
-   "loc": "12099 Tempelhof",
-   "d": "01.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-insta360-x6-essentials-bundle-neu-versiegelt-/3528806304-245-3409",
-   "p_alt": "749 €",
-   "p_seit": "2026-11-10"
   }
  ]
 }
