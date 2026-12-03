@@ -1,8 +1,21 @@
 {
- "generated": "2026-12-02T07:24:29+00:00",
+ "generated": "2026-12-03T12:09:28+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 43,
+ "count": 42,
  "ads": [
+  {
+   "id": "3502131017",
+   "t": "Grafikkarten Ankauf Berlin – GPU verkaufen | Sofort Bargeld",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a510e7ee-7043-4420-b7c8-df7ff9ba5e12?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a510e7ee-7043-4420-b7c8-df7ff9ba5e12?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-02",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 16:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grafikkarten-ankauf-berlin-gpu-verkaufen-sofort-bargeld/3502131017-225-3409"
+  },
   {
    "id": "3528806304",
    "t": "⭐️ TOP ANGEBOT ⭐️ INSTA360 X6 ESSENTIALS-BUNDLE NEU VERSIEGELT ⭐️",
@@ -15,7 +28,7 @@
    ],
    "ts": "2026-12-01",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 18:07",
+   "d": "01.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-insta360-x6-essentials-bundle-neu-versiegelt-/3528806304-245-3409"
   },
   {
@@ -30,7 +43,7 @@
    ],
    "ts": "2026-12-01",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 17:36",
+   "d": "01.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-14-pro-max-256gb-lila-83-akku/3587833898-173-3409"
   },
   {
@@ -45,7 +58,7 @@
    ],
    "ts": "2026-12-01",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:02",
+   "d": "01.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/samsung-odyssey-oled-g6-s27dg600su-27-zoll-qhd-360hz-top-zustand/3587735057-225-3409"
   },
   {
@@ -330,21 +343,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/dj-equipment-ankauf-berlin-pioneer-denon-allen-heath/3466913005-172-3409"
   },
   {
-   "id": "3578243210",
-   "t": "⭐ iPhone 17 Pro Max 256GB Silber | OVP | 92% Akku ⭐",
-   "p": "879 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc971eaa-4178-4232-adbd-765f5ada3e9c?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc971eaa-4178-4232-adbd-765f5ada3e9c?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/38c28348-f957-4b26-a40d-9829bb923b53?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3eb4b0ba-f865-46a8-a938-fb5715877d14?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-17-pro-max-256gb-silber-ovp-92-akku-/3578243210-173-3409"
-  },
-  {
    "id": "3548800262",
    "t": "DJI FPV Combo Komplettset – 1 Bat + 1 Cont. 1 Motion Controller",
    "p": "599 €",
@@ -627,19 +625,6 @@
    "loc": "12099 Tempelhof",
    "d": "07.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-watch-ultra-3-49-mm-saphirglas-mit-ovp-top-zustand/3564260232-405-3409"
-  },
-  {
-   "id": "3502131017",
-   "t": "Grafikkarten Ankauf Berlin – GPU verkaufen | Sofort Bargeld",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a510e7ee-7043-4420-b7c8-df7ff9ba5e12?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a510e7ee-7043-4420-b7c8-df7ff9ba5e12?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-02",
-   "loc": "12099 Tempelhof",
-   "d": "02.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/grafikkarten-ankauf-berlin-gpu-verkaufen-sofort-bargeld/3502131017-225-3409"
   }
  ]
 }
