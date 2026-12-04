@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-03T12:09:28+00:00",
+ "generated": "2026-12-04T18:33:34+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 42,
  "ads": [
+  {
+   "id": "3590248575",
+   "t": "⭐ THRUSTMASTER T300 RS GT | PS5 PS4 PS3 PC | 3 PEDALE ⭐",
+   "p": "219 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc1c3a2c-aa38-4614-9c1b-edff34f75ac0?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc1c3a2c-aa38-4614-9c1b-edff34f75ac0?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6e3d71c6-2906-4ac2-94e6-6f469b65ab93?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/35609add-f595-4cfd-b6d2-10d9ba2372e5?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-04",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 16:15",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-thrustmaster-t300-rs-gt-ps5-ps4-ps3-pc-3-pedale-/3590248575-279-3409"
+  },
+  {
+   "id": "3590092910",
+   "t": "⭐ HP 17-cp2260ng | Ryzen 5 | 17,3\" FHD IPS | 512GB | OVP ⭐",
+   "p": "529 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23dca1fb-3fe2-4156-aef6-67b5af73d8ac?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23dca1fb-3fe2-4156-aef6-67b5af73d8ac?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d09cd21-fa58-4123-84ce-1f905e049e04?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4902b27-7f7b-4e51-981c-f459c839ce3d?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-04",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 13:41",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-hp-17-cp2260ng-ryzen-5-17-3-fhd-ips-512gb-ovp-/3590092910-278-3409"
+  },
   {
    "id": "3502131017",
    "t": "Grafikkarten Ankauf Berlin – GPU verkaufen | Sofort Bargeld",
@@ -13,7 +43,7 @@
    ],
    "ts": "2026-12-02",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:07",
+   "d": "02.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/grafikkarten-ankauf-berlin-gpu-verkaufen-sofort-bargeld/3502131017-225-3409"
   },
   {
@@ -35,9 +65,9 @@
    "id": "3587833898",
    "t": "⭐ iPhone 14 Pro Max 256GB | Lila | 83% Akku",
    "p": "449 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccc0c617-371f-4096-a3cf-e20efd610239?rule=$_59.AUTO",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2fc92fe6-2752-4bd1-848a-f658cd3d5c8b?rule=$_59.AUTO",
    "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccc0c617-371f-4096-a3cf-e20efd610239?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2fc92fe6-2752-4bd1-848a-f658cd3d5c8b?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2390a7b-0b8d-4693-948e-368d111c6d24?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/5954d205-4a59-4bb9-b327-29f4524b69fd?rule=$_59.AUTO"
    ],
@@ -150,21 +180,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-ankauf-berlin-macbook-verkaufen-sofort-bargeld/3497961759-278-3409"
   },
   {
-   "id": "3497742902",
-   "t": "⭐️ FiiO K19 High-End DAC & Kopfhörerverstärker mit OVP ⭐️",
-   "p": "999 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a86d941-afe1-4ae7-b9fd-85b3e9a851ab?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a86d941-afe1-4ae7-b9fd-85b3e9a851ab?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f1377bc-004b-422a-a819-4a41f506c407?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b7fcaab-092d-4d3d-95e4-63b79c66edd9?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-fiio-k19-high-end-dac-kopfhoererverstaerker-mit-ovp-/3497742902-172-3409"
-  },
-  {
    "id": "3497960027",
    "t": "iPhone Ankauf – Faire Preise für iPhone 17, 16, 15, 14 & Pro Max",
    "p": "VB",
@@ -205,9 +220,7 @@
    "ts": "2026-11-25",
    "loc": "12099 Tempelhof",
    "d": "25.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409",
-   "p_alt": "269 €",
-   "p_seit": "2026-11-12"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409"
   },
   {
    "id": "3582251123",
@@ -257,7 +270,7 @@
   {
    "id": "3581383578",
    "t": "⭐ iPhone Duo 256 GB Night Sky | 100% Akku | W. NEU | 11/2027 ⭐",
-   "p": "2.129 €",
+   "p": "2.079 €",
    "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
    "imgs": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
@@ -267,7 +280,9 @@
    "ts": "2026-11-24",
    "loc": "12099 Tempelhof",
    "d": "24.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409",
+   "p_alt": "2.129 €",
+   "p_seit": "2026-12-04"
   },
   {
    "id": "3581230996",
@@ -489,21 +504,6 @@
    "loc": "12099 Tempelhof",
    "d": "18.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
-  },
-  {
-   "id": "3573020173",
-   "t": "⭐ TOP ANGEBOT ⭐ GIGABYTE G5 KF5 2024 ⭐ RTX 4060 ⭐",
-   "p": "779 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/367f9417-ace0-4338-aed4-c3ab87ecc111?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/367f9417-ace0-4338-aed4-c3ab87ecc111?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e757fd73-e66c-430b-b8eb-e39eb54300cf?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33427e19-0f4c-4791-b018-9b16cdf1d104?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-15",
-   "loc": "12099 Tempelhof",
-   "d": "15.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-gigabyte-g5-kf5-2024-rtx-4060-/3573020173-278-3409"
   },
   {
    "id": "3541481474",
