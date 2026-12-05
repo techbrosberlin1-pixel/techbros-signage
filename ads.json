@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-04T18:33:34+00:00",
+ "generated": "2026-12-05T18:32:29+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 42,
  "ads": [
+  {
+   "id": "3591097069",
+   "t": "Acer Nitro 5 | i7 12. Gen. | RTX 4050 6GB | 16GB RAM | 512GB SSD",
+   "p": "599 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433ea505-f8fb-4548-9e38-7e7681a488ee?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433ea505-f8fb-4548-9e38-7e7681a488ee?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d9d1b8a1-2090-49e5-ab51-5e2457fcb558?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d95419a-7707-40e1-b81d-72995c28561f?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-05",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 15:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/acer-nitro-5-i7-12-gen-rtx-4050-6gb-16gb-ram-512gb-ssd/3591097069-278-3409"
+  },
   {
    "id": "3590248575",
    "t": "⭐ THRUSTMASTER T300 RS GT | PS5 PS4 PS3 PC | 3 PEDALE ⭐",
@@ -15,7 +30,7 @@
    ],
    "ts": "2026-12-04",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 16:15",
+   "d": "Gestern, 16:15",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-thrustmaster-t300-rs-gt-ps5-ps4-ps3-pc-3-pedale-/3590248575-279-3409"
   },
   {
@@ -30,7 +45,7 @@
    ],
    "ts": "2026-12-04",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 13:41",
+   "d": "Gestern, 13:41",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-hp-17-cp2260ng-ryzen-5-17-3-fhd-ips-512gb-ovp-/3590092910-278-3409"
   },
   {
@@ -412,21 +427,6 @@
    "loc": "12099 Tempelhof",
    "d": "20.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-macbook-air-m2-8-gb-ram-256-gb-ssd-92-akku-/3577321359-278-3409"
-  },
-  {
-   "id": "3546614551",
-   "t": "⭐ TOP ANGEBOT ⭐ NINTENDO SWITCH 2 ⭐ WIE NEU ⭐",
-   "p": "419 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe2cf42-c303-4481-bb0b-9ad94ffe12b6?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe2cf42-c303-4481-bb0b-9ad94ffe12b6?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a593b8d6-e383-4d1a-9ca5-671a0a525fb4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/8507dc7b-c2b7-4ce7-8c40-3a3b80f690ef?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-19",
-   "loc": "12099 Tempelhof",
-   "d": "19.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-nintendo-switch-2-wie-neu-/3546614551-279-3409"
   },
   {
    "id": "3576418313",
