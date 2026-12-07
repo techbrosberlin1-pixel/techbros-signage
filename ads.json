@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-06T18:24:08+00:00",
+ "generated": "2026-12-07T23:28:29+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 42,
+ "count": 41,
  "ads": [
+  {
+   "id": "3564360957",
+   "t": "Apple iPhone 18 Pro Max 512 GB Schwarz | Neu & Versiegelt",
+   "p": "1.669 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffaa9c33-5b0d-4e1e-adc4-5b5183f6f3b6?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8aa9b29c-8c24-4245-9baf-37d42e15a9f1?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-06",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 09:09",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-18-pro-max-512-gb-schwarz-neu-versiegelt/3564360957-173-3409"
+  },
+  {
+   "id": "3564260232",
+   "t": "Apple Watch Ultra 3 49 mm Saphirglas mit OVP | Top Zustand",
+   "p": "489 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/af791de8-8331-4e7c-b45c-a6f8c4704067?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/af791de8-8331-4e7c-b45c-a6f8c4704067?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88a4bb8e-3737-4654-8c9b-5daa9ff15c66?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd7a0fcb-8f10-4bf6-bffe-2e72d774b541?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-06",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 08:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-watch-ultra-3-49-mm-saphirglas-mit-ovp-top-zustand/3564260232-405-3409"
+  },
   {
    "id": "3591097069",
    "t": "Acer Nitro 5 | i7 12. Gen. | RTX 4050 6GB | 16GB RAM | 512GB SSD",
@@ -15,7 +45,7 @@
    ],
    "ts": "2026-12-05",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 15:07",
+   "d": "05.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/acer-nitro-5-i7-12-gen-rtx-4050-6gb-16gb-ram-512gb-ssd/3591097069-278-3409"
   },
   {
@@ -251,21 +281,6 @@
    "loc": "12099 Tempelhof",
    "d": "25.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-watch-ultra-2-49-mm-gps-cellular/3582251123-405-3409"
-  },
-  {
-   "id": "3582240596",
-   "t": "⭐️ Lenovo IdeaPad 5 Pro 14\" i5-1240P 16GB 512GB OVP Laptop ⭐️",
-   "p": "469 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f59c795c-baeb-4e0a-b362-badf1dacd77b?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f59c795c-baeb-4e0a-b362-badf1dacd77b?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/415bf95a-9140-4591-8def-ea6e4ff6bd9e?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b1e18094-7457-491d-b196-5e9aa044be86?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-25",
-   "loc": "12099 Tempelhof",
-   "d": "25.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-lenovo-ideapad-5-pro-14-i5-1240p-16gb-512gb-ovp-laptop-/3582240596-278-3409"
   },
   {
    "id": "3523741277",
@@ -595,36 +610,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/denon-dj-prime-4-4-deck-dj-system-magma-case-decksaver/3535403405-172-3409",
    "p_alt": "1.599 €",
    "p_seit": "2026-12-02"
-  },
-  {
-   "id": "3564360957",
-   "t": "Apple iPhone 18 Pro Max 512 GB Schwarz | Neu & Versiegelt",
-   "p": "1.669 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffaa9c33-5b0d-4e1e-adc4-5b5183f6f3b6?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8aa9b29c-8c24-4245-9baf-37d42e15a9f1?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-07",
-   "loc": "12099 Tempelhof",
-   "d": "07.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-iphone-18-pro-max-512-gb-schwarz-neu-versiegelt/3564360957-173-3409"
-  },
-  {
-   "id": "3564260232",
-   "t": "Apple Watch Ultra 3 49 mm Saphirglas mit OVP | Top Zustand",
-   "p": "489 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/af791de8-8331-4e7c-b45c-a6f8c4704067?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/af791de8-8331-4e7c-b45c-a6f8c4704067?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88a4bb8e-3737-4654-8c9b-5daa9ff15c66?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd7a0fcb-8f10-4bf6-bffe-2e72d774b541?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-07",
-   "loc": "12099 Tempelhof",
-   "d": "07.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-watch-ultra-3-49-mm-saphirglas-mit-ovp-top-zustand/3564260232-405-3409"
   }
  ]
 }
