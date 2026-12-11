@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-10T00:27:58+00:00",
+ "generated": "2026-12-11T02:58:50+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 42,
+ "count": 41,
  "ads": [
   {
    "id": "3594783427",
@@ -15,7 +15,7 @@
    ],
    "ts": "2026-12-09",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:21",
+   "d": "09.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-ps5-disc-edition-825gb-1-controller-top-zustand/3594783427-279-3409"
   },
   {
@@ -29,7 +29,7 @@
    ],
    "ts": "2026-12-09",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:07",
+   "d": "09.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-berlin-sofort-bargeld-/3508870906-173-3409"
   },
   {
@@ -78,21 +78,6 @@
    "loc": "12099 Tempelhof",
    "d": "07.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-watch-ultra-3-49-mm-saphirglas-mit-ovp-top-zustand/3564260232-405-3409"
-  },
-  {
-   "id": "3591097069",
-   "t": "Acer Nitro 5 | i7 12. Gen. | RTX 4050 6GB | 16GB RAM | 512GB SSD",
-   "p": "599 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433ea505-f8fb-4548-9e38-7e7681a488ee?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/433ea505-f8fb-4548-9e38-7e7681a488ee?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d9d1b8a1-2090-49e5-ab51-5e2457fcb558?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d95419a-7707-40e1-b81d-72995c28561f?rule=$_59.AUTO"
-   ],
-   "ts": "2026-12-05",
-   "loc": "12099 Tempelhof",
-   "d": "05.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/acer-nitro-5-i7-12-gen-rtx-4050-6gb-16gb-ram-512gb-ssd/3591097069-278-3409"
   },
   {
    "id": "3590248575",
