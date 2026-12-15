@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-14T01:28:52+00:00",
+ "generated": "2026-12-15T07:12:16+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 43,
  "ads": [
+  {
+   "id": "3570719722",
+   "t": "Apple iPad Air 11\" M2 | 128 GB | Top Zustand |",
+   "p": "499 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b4b5571-b783-47ff-a377-03d68bae0f9f?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b4b5571-b783-47ff-a377-03d68bae0f9f?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c320aeef-5ad8-403e-9659-4a6b63a9f3e4?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b092f197-6ca1-409d-97f1-067f222c6605?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-14",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 19:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-ipad-air-11-m2-128-gb-top-zustand-/3570719722-285-3409"
+  },
+  {
+   "id": "3541481474",
+   "t": "⭐ TOP ANGEBOT ⭐ INTEL CORE ULTRA 7 265K ⭐ 20 KERNE ⭐",
+   "p": "239 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2d2065f-4c2f-44d9-a35d-6ae05d5cc107?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2d2065f-4c2f-44d9-a35d-6ae05d5cc107?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/554a01bf-824c-4ac6-a75f-e3f15dcbfea5?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/39/39c18880-92e1-4805-828d-4e9bbe8db226?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-14",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 19:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-intel-core-ultra-7-265k-20-kerne-/3541481474-225-3409"
+  },
+  {
+   "id": "3541475597",
+   "t": "⭐ Samsung 990 PRO 1TB NVMe M.2 SSD PCIe 4.0 ⭐",
+   "p": "179 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfee37b5-7ec4-4966-82b3-89f1d618c0e4?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfee37b5-7ec4-4966-82b3-89f1d618c0e4?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d1721ca5-dc83-4097-9262-44cad776f97e?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17ebeb20-fa8d-47ea-841f-3ae168960f71?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-14",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 18:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-990-pro-1tb-nvme-m-2-ssd-pcie-4-0-/3541475597-225-3409"
+  },
   {
    "id": "3484559555",
    "t": "⚡ CORSAIR iCUE LINK H150i LCD ⚡ 360-MM-AIO-WASSERKÜHLUNG LCD",
@@ -595,51 +640,6 @@
    "loc": "12099 Tempelhof",
    "d": "18.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
-  },
-  {
-   "id": "3541481474",
-   "t": "⭐ TOP ANGEBOT ⭐ INTEL CORE ULTRA 7 265K ⭐ 20 KERNE ⭐",
-   "p": "239 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2d2065f-4c2f-44d9-a35d-6ae05d5cc107?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2d2065f-4c2f-44d9-a35d-6ae05d5cc107?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/554a01bf-824c-4ac6-a75f-e3f15dcbfea5?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/39/39c18880-92e1-4805-828d-4e9bbe8db226?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-14",
-   "loc": "12099 Tempelhof",
-   "d": "14.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-intel-core-ultra-7-265k-20-kerne-/3541481474-225-3409"
-  },
-  {
-   "id": "3541475597",
-   "t": "⭐ Samsung 990 PRO 1TB NVMe M.2 SSD PCIe 4.0 ⭐",
-   "p": "179 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfee37b5-7ec4-4966-82b3-89f1d618c0e4?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfee37b5-7ec4-4966-82b3-89f1d618c0e4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d1721ca5-dc83-4097-9262-44cad776f97e?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17ebeb20-fa8d-47ea-841f-3ae168960f71?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-14",
-   "loc": "12099 Tempelhof",
-   "d": "14.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-990-pro-1tb-nvme-m-2-ssd-pcie-4-0-/3541475597-225-3409"
-  },
-  {
-   "id": "3570719722",
-   "t": "Apple iPad Air 11\" M2 | 128 GB | Top Zustand |",
-   "p": "499 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b4b5571-b783-47ff-a377-03d68bae0f9f?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b4b5571-b783-47ff-a377-03d68bae0f9f?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c320aeef-5ad8-403e-9659-4a6b63a9f3e4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b092f197-6ca1-409d-97f1-067f222c6605?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-14",
-   "loc": "12099 Tempelhof",
-   "d": "14.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-ipad-air-11-m2-128-gb-top-zustand-/3570719722-285-3409"
   }
  ]
 }
