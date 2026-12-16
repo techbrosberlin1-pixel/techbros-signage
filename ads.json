@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-15T07:12:16+00:00",
+ "generated": "2026-12-16T04:37:27+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 43,
+ "count": 46,
  "ads": [
+  {
+   "id": "3599889054",
+   "t": "Gaming-PC | i5-10400F | RX 6600 | 16GB RAM | 1,5TB SSD | RGB",
+   "p": "499 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87341bbe-fa7a-4a0a-a2b2-a41790dd47a2?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87341bbe-fa7a-4a0a-a2b2-a41790dd47a2?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2ba0812-1fdc-464c-a6dd-94ed95bb64e2?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/1676b63c-2a2e-49ab-8d5b-c3802fc9ef64?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-15",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 12:42",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-pc-i5-10400f-rx-6600-16gb-ram-1-5tb-ssd-rgb/3599889054-228-3409"
+  },
+  {
+   "id": "3599920291",
+   "t": "Razer Blade Stealth 13 (2019) | i7 | 16GB RAM | 1TB SSD",
+   "p": "389 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa4661e6-9f09-49c0-a892-641f2c1fadb8?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa4661e6-9f09-49c0-a892-641f2c1fadb8?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cad5d2d-4a06-4d37-b928-0b2260386363?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/040a7179-fb83-4990-827e-5c6c6fda5f44?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-15",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 12:05",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/razer-blade-stealth-13-2019-i7-16gb-ram-1tb-ssd/3599920291-278-3409"
+  },
+  {
+   "id": "3599911864",
+   "t": "Lenovo ThinkPad P15 Gen 1 | i7 | RTX 3000 | 32GB RAM | 4TB SSD",
+   "p": "799 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d22f7eb-e028-4f16-982e-99aef5e97789?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d22f7eb-e028-4f16-982e-99aef5e97789?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48cb7a49-3668-461d-8fa7-f3a0057b7187?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/75/751573e4-0b83-46a1-b41f-274dd8e9c712?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-15",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 11:56",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lenovo-thinkpad-p15-gen-1-i7-rtx-3000-32gb-ram-4tb-ssd/3599911864-278-3409"
+  },
   {
    "id": "3570719722",
    "t": "Apple iPad Air 11\" M2 | 128 GB | Top Zustand |",
@@ -15,7 +60,7 @@
    ],
    "ts": "2026-12-14",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 19:08",
+   "d": "14.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-ipad-air-11-m2-128-gb-top-zustand-/3570719722-285-3409"
   },
   {
@@ -30,7 +75,7 @@
    ],
    "ts": "2026-12-14",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 19:07",
+   "d": "14.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-intel-core-ultra-7-265k-20-kerne-/3541481474-225-3409"
   },
   {
@@ -45,7 +90,7 @@
    ],
    "ts": "2026-12-14",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 18:07",
+   "d": "14.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-990-pro-1tb-nvme-m-2-ssd-pcie-4-0-/3541475597-225-3409"
   },
   {
