@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-16T04:37:27+00:00",
+ "generated": "2026-12-16T19:44:38+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 46,
+ "count": 47,
  "ads": [
+  {
+   "id": "3601029475",
+   "t": "iPhone 18 Pro Max 256GB Burgundy | 100% Akku | Apple-Schutz | OVP",
+   "p": "1.399 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e5028dd3-d6ec-45ef-b41b-7ebed38d3120?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e5028dd3-d6ec-45ef-b41b-7ebed38d3120?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4aa05420-0067-42aa-a3f8-cbb7d0b0a072?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aec7dc7f-f50a-4790-8981-b8887d047ba0?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-16",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 17:51",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-18-pro-max-256gb-burgundy-100-akku-apple-schutz-ovp/3601029475-173-3409"
+  },
   {
    "id": "3599889054",
    "t": "Gaming-PC | i5-10400F | RX 6600 | 16GB RAM | 1,5TB SSD | RGB",
