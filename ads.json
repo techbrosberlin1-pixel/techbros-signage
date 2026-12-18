@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-17T16:10:52+00:00",
+ "generated": "2026-12-18T16:00:29+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 47,
+ "count": 46,
  "ads": [
+  {
+   "id": "3575670366",
+   "t": "⭐ TOP ANGEBOT ⭐ Apple AirPods Max 1. Generation | Creme",
+   "p": "199 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef9af2c4-84c2-4660-8124-3aedeb6afe4a?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef9af2c4-84c2-4660-8124-3aedeb6afe4a?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c2033e5-ab6d-4c2a-9adf-4be59859c082?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3f75f5e-8f23-41ee-92c4-d62b3b26c485?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-18",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 16:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-airpods-max-1-generation-creme/3575670366-172-3409",
+   "p_alt": "219 €",
+   "p_seit": "2026-12-17"
+  },
+  {
+   "id": "3575637767",
+   "t": "⭐ GAMING PC ⭐ TOP ANGEBOT ⭐ AMD RYZEN 5 3600 | GTX 1650 | 16 GB",
+   "p": "399 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2c02d97-6a3b-48f0-bfee-990a547ff5b0?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2c02d97-6a3b-48f0-bfee-990a547ff5b0?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4cfd9526-b7af-4ad6-b8f0-910109100588?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/44/4455838d-65a9-41af-abc6-3ab0e3fc930a?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-18",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 08:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
+  },
   {
    "id": "3601663007",
    "t": "iPhone 17 Pro 256GB Orange |100% Akku | Apple-Schutz| Top Zustand",
@@ -15,7 +47,7 @@
    ],
    "ts": "2026-12-17",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 15:19",
+   "d": "Gestern, 15:19",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-pro-256gb-orange-100-akku-apple-schutz-top-zustand/3601663007-173-3409"
   },
   {
@@ -30,7 +62,7 @@
    ],
    "ts": "2026-12-16",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 17:51",
+   "d": "16.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-18-pro-max-256gb-burgundy-100-akku-apple-schutz-ovp/3601029475-173-3409"
   },
   {
@@ -62,21 +94,6 @@
    "loc": "12099 Tempelhof",
    "d": "15.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/razer-blade-stealth-13-2019-i7-16gb-ram-1tb-ssd/3599920291-278-3409"
-  },
-  {
-   "id": "3599911864",
-   "t": "Lenovo ThinkPad P15 Gen 1 | i7 | RTX 3000 | 32GB RAM | 4TB SSD",
-   "p": "799 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d22f7eb-e028-4f16-982e-99aef5e97789?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d22f7eb-e028-4f16-982e-99aef5e97789?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48cb7a49-3668-461d-8fa7-f3a0057b7187?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/75/751573e4-0b83-46a1-b41f-274dd8e9c712?rule=$_59.AUTO"
-   ],
-   "ts": "2026-12-15",
-   "loc": "12099 Tempelhof",
-   "d": "15.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/lenovo-thinkpad-p15-gen-1-i7-rtx-3000-32gb-ram-4tb-ssd/3599911864-278-3409"
   },
   {
    "id": "3570719722",
@@ -674,38 +691,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-air-13-m5-16gb-ram-512gb-ssd-neu-ovp/3546520004-278-3409",
    "p_alt": "1.149 €",
    "p_seit": "2026-12-17"
-  },
-  {
-   "id": "3575670366",
-   "t": "⭐ TOP ANGEBOT ⭐ Apple AirPods Max 1. Generation | Creme",
-   "p": "199 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef9af2c4-84c2-4660-8124-3aedeb6afe4a?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef9af2c4-84c2-4660-8124-3aedeb6afe4a?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c2033e5-ab6d-4c2a-9adf-4be59859c082?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3f75f5e-8f23-41ee-92c4-d62b3b26c485?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-18",
-   "loc": "12099 Tempelhof",
-   "d": "18.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-airpods-max-1-generation-creme/3575670366-172-3409",
-   "p_alt": "219 €",
-   "p_seit": "2026-12-17"
-  },
-  {
-   "id": "3575637767",
-   "t": "⭐ GAMING PC ⭐ TOP ANGEBOT ⭐ AMD RYZEN 5 3600 | GTX 1650 | 16 GB",
-   "p": "399 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2c02d97-6a3b-48f0-bfee-990a547ff5b0?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2c02d97-6a3b-48f0-bfee-990a547ff5b0?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4cfd9526-b7af-4ad6-b8f0-910109100588?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/44/4455838d-65a9-41af-abc6-3ab0e3fc930a?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-18",
-   "loc": "12099 Tempelhof",
-   "d": "18.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
   }
  ]
 }
