@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-18T16:00:29+00:00",
+ "generated": "2026-12-19T15:17:07+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 46,
+ "count": 47,
  "ads": [
+  {
+   "id": "3576409232",
+   "t": "⭐ LENOVO LEGION PRO 32UD-10 Gaming Monitor Wie Neu ⭐",
+   "p": "529 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd3caf5d-84eb-4662-b5ee-0cf2fe634ac7?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd3caf5d-84eb-4662-b5ee-0cf2fe634ac7?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b67bd8b9-508f-4e4e-be09-bc0ecddec0b4?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7327588-7b77-4617-95b8-c21361d925a9?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-19",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 14:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-lenovo-legion-pro-32ud-10-gaming-monitor-wie-neu-/3576409232-225-3409"
+  },
+  {
+   "id": "3546520004",
+   "t": "Apple MacBook Air 13” M5 | 16GB RAM | 512GB SSD | NEU & OVP",
+   "p": "1.100 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd1d678f-684b-4ba6-b17b-881950868211?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd1d678f-684b-4ba6-b17b-881950868211?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93f8dd05-e702-4cb9-99e7-df62d154a376?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9164857-6d9b-492e-a034-f14badcab422?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-19",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 09:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-air-13-m5-16gb-ram-512gb-ssd-neu-ovp/3546520004-278-3409",
+   "p_alt": "1.149 €",
+   "p_seit": "2026-12-17"
+  },
+  {
+   "id": "3602634731",
+   "t": "⭐️ MacBook Air M2 | 16GB RAM | 256GB SSD | 99% Akku ⭐️",
+   "p": "699 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00ec4d1a-36ec-44f3-8cc7-94920be92334?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00ec4d1a-36ec-44f3-8cc7-94920be92334?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a3ed24d3-beed-4486-a6a4-41473c6adfa3?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7d81a9e0-8ff6-44ac-b7b1-a4e8a5e1137f?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-18",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 19:29",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-macbook-air-m2-16gb-ram-256gb-ssd-99-akku-/3602634731-278-3409"
+  },
   {
    "id": "3575670366",
    "t": "⭐ TOP ANGEBOT ⭐ Apple AirPods Max 1. Generation | Creme",
@@ -15,7 +62,7 @@
    ],
    "ts": "2026-12-18",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 16:08",
+   "d": "Gestern, 16:08",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-airpods-max-1-generation-creme/3575670366-172-3409",
    "p_alt": "219 €",
    "p_seit": "2026-12-17"
@@ -32,7 +79,7 @@
    ],
    "ts": "2026-12-18",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 08:08",
+   "d": "Gestern, 08:08",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-gaming-pc-top-angebot-amd-ryzen-5-3600-gtx-1650-16-gb/3575637767-228-3409"
   },
   {
@@ -47,7 +94,7 @@
    ],
    "ts": "2026-12-17",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 15:19",
+   "d": "17.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-pro-256gb-orange-100-akku-apple-schutz-top-zustand/3601663007-173-3409"
   },
   {
@@ -659,38 +706,6 @@
    "loc": "12099 Tempelhof",
    "d": "19.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/r-de-podmic-usb-podcast-mikrofon-unbenutzt-ovp-geoeffnet/3576418313-172-3409"
-  },
-  {
-   "id": "3576409232",
-   "t": "⭐ LENOVO LEGION PRO 32UD-10 Gaming Monitor Wie Neu ⭐",
-   "p": "529 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd3caf5d-84eb-4662-b5ee-0cf2fe634ac7?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd3caf5d-84eb-4662-b5ee-0cf2fe634ac7?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b67bd8b9-508f-4e4e-be09-bc0ecddec0b4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7327588-7b77-4617-95b8-c21361d925a9?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-19",
-   "loc": "12099 Tempelhof",
-   "d": "19.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-lenovo-legion-pro-32ud-10-gaming-monitor-wie-neu-/3576409232-225-3409"
-  },
-  {
-   "id": "3546520004",
-   "t": "Apple MacBook Air 13” M5 | 16GB RAM | 512GB SSD | NEU & OVP",
-   "p": "1.100 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd1d678f-684b-4ba6-b17b-881950868211?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd1d678f-684b-4ba6-b17b-881950868211?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93f8dd05-e702-4cb9-99e7-df62d154a376?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9164857-6d9b-492e-a034-f14badcab422?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-19",
-   "loc": "12099 Tempelhof",
-   "d": "19.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-air-13-m5-16gb-ram-512gb-ssd-neu-ovp/3546520004-278-3409",
-   "p_alt": "1.149 €",
-   "p_seit": "2026-12-17"
   }
  ]
 }
