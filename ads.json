@@ -1,8 +1,75 @@
 {
- "generated": "2026-12-20T15:30:32+00:00",
+ "generated": "2026-12-21T19:38:05+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 46,
  "ads": [
+  {
+   "id": "3466932702",
+   "t": "iPhone 17 Ankauf Berlin | iPhone 17 Pro & Pro Max verkaufen",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0be2e037-5818-4faa-a9d0-eda8a628a08b?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0be2e037-5818-4faa-a9d0-eda8a628a08b?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-21",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 20:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-ankauf-berlin-iphone-17-pro-pro-max-verkaufen/3466932702-173-3409"
+  },
+  {
+   "id": "3466913005",
+   "t": "DJ Equipment Ankauf Berlin | Pioneer, Denon, Allen & Heath",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cac6c010-7859-49da-9814-f1296cfdefb0?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cac6c010-7859-49da-9814-f1296cfdefb0?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-21",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 18:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dj-equipment-ankauf-berlin-pioneer-denon-allen-heath/3466913005-172-3409"
+  },
+  {
+   "id": "3548800262",
+   "t": "DJI FPV Combo Komplettset – 1 Bat + 1 Cont. 1 Motion Controller",
+   "p": "599 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdc68ccd-ac20-4de5-9085-da694092e2f7?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdc68ccd-ac20-4de5-9085-da694092e2f7?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d7ce3524-d447-4364-b16e-6e1fb2c24e68?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/53698a60-05dd-43e2-ae8f-836a441e66d5?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-21",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 15:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dji-fpv-combo-komplettset-1-bat-1-cont-1-motion-controller/3548800262-168-3409"
+  },
+  {
+   "id": "3466899960",
+   "t": "Gaming Laptop Ankauf Berlin | RTX Notebook verkaufen",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/24b66f5a-b72c-499f-9876-cb827a368dfb?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/24b66f5a-b72c-499f-9876-cb827a368dfb?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-21",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 12:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-laptop-ankauf-berlin-rtx-notebook-verkaufen/3466899960-278-3409"
+  },
+  {
+   "id": "3466896994",
+   "t": "MacBook verkaufen in Berlin | Faire Ankaufspreise",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7496605a-6729-4371-a055-2df591dccbc5?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7496605a-6729-4371-a055-2df591dccbc5?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-21",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 10:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-verkaufen-in-berlin-faire-ankaufspreise/3466896994-278-3409"
+  },
   {
    "id": "3577321359",
    "t": "⚡ APPLE MACBOOK AIR M2 ✨ 8 GB RAM | 256 GB SSD | 92 % AKKU ⚡",
@@ -15,7 +82,7 @@
    ],
    "ts": "2026-12-20",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 09:08",
+   "d": "Gestern, 09:08",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-macbook-air-m2-8-gb-ram-256-gb-ssd-92-akku-/3577321359-278-3409"
   },
   {
@@ -30,7 +97,7 @@
    ],
    "ts": "2026-12-19",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 20:17",
+   "d": "19.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/r-de-podmic-usb-podcast-mikrofon-unbenutzt-ovp-geoeffnet/3576418313-172-3409"
   },
   {
@@ -45,7 +112,7 @@
    ],
    "ts": "2026-12-19",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 14:08",
+   "d": "19.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-lenovo-legion-pro-32ud-10-gaming-monitor-wie-neu-/3576409232-225-3409"
   },
   {
@@ -60,7 +127,7 @@
    ],
    "ts": "2026-12-19",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 09:07",
+   "d": "19.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-air-13-m5-16gb-ram-512gb-ssd-neu-ovp/3546520004-278-3409",
    "p_alt": "1.149 €",
    "p_seit": "2026-12-17"
@@ -624,73 +691,6 @@
    "loc": "12099 Tempelhof",
    "d": "22.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/acemagic-lx15-pro-15-6-ryzen-3-16gb-512gb-ssd-win11-laptop/3467798668-278-3409"
-  },
-  {
-   "id": "3466932702",
-   "t": "iPhone 17 Ankauf Berlin | iPhone 17 Pro & Pro Max verkaufen",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0be2e037-5818-4faa-a9d0-eda8a628a08b?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0be2e037-5818-4faa-a9d0-eda8a628a08b?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-ankauf-berlin-iphone-17-pro-pro-max-verkaufen/3466932702-173-3409"
-  },
-  {
-   "id": "3466913005",
-   "t": "DJ Equipment Ankauf Berlin | Pioneer, Denon, Allen & Heath",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cac6c010-7859-49da-9814-f1296cfdefb0?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cac6c010-7859-49da-9814-f1296cfdefb0?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/dj-equipment-ankauf-berlin-pioneer-denon-allen-heath/3466913005-172-3409"
-  },
-  {
-   "id": "3548800262",
-   "t": "DJI FPV Combo Komplettset – 1 Bat + 1 Cont. 1 Motion Controller",
-   "p": "599 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdc68ccd-ac20-4de5-9085-da694092e2f7?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fd/fdc68ccd-ac20-4de5-9085-da694092e2f7?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d7ce3524-d447-4364-b16e-6e1fb2c24e68?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/53698a60-05dd-43e2-ae8f-836a441e66d5?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/dji-fpv-combo-komplettset-1-bat-1-cont-1-motion-controller/3548800262-168-3409"
-  },
-  {
-   "id": "3466899960",
-   "t": "Gaming Laptop Ankauf Berlin | RTX Notebook verkaufen",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/24b66f5a-b72c-499f-9876-cb827a368dfb?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/24b66f5a-b72c-499f-9876-cb827a368dfb?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-laptop-ankauf-berlin-rtx-notebook-verkaufen/3466899960-278-3409"
-  },
-  {
-   "id": "3466896994",
-   "t": "MacBook verkaufen in Berlin | Faire Ankaufspreise",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7496605a-6729-4371-a055-2df591dccbc5?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7496605a-6729-4371-a055-2df591dccbc5?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-21",
-   "loc": "12099 Tempelhof",
-   "d": "21.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-verkaufen-in-berlin-faire-ankaufspreise/3466896994-278-3409"
   }
  ]
 }
