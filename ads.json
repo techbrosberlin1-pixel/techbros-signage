@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-23T16:58:09+00:00",
+ "generated": "2026-12-24T16:56:44+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
- "count": 45,
+ "count": 44,
  "ads": [
+  {
+   "id": "3581383578",
+   "t": "⭐ iPhone Duo 256 GB Night Sky | 100% Akku | W. NEU | 11/2027 ⭐",
+   "p": "2.079 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84e65ab5-acaf-431c-a1bf-5b407f6029c4?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41fff459-20e5-4e46-80ad-e4a7c302dbcb?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-24",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 14:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409",
+   "p_alt": "2.129 €",
+   "p_seit": "2026-12-04"
+  },
+  {
+   "id": "3581230996",
+   "t": "⭐️ TOP ANGEBOT ⭐️ HP ELITEBOOK 6 G1i 16” NOTEBOOK AI PC",
+   "p": "999 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06dc6515-f88a-4e12-8186-d3282bf428e3?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06dc6515-f88a-4e12-8186-d3282bf428e3?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45f814be-db1f-45ff-86ba-5e58eb804334?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4559319-b152-4875-ad4b-481885e96cb7?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-24",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 13:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-hp-elitebook-6-g1i-16-notebook-ai-pc/3581230996-278-3409"
+  },
   {
    "id": "3606490086",
    "t": "⭐️ Apple iPhone 18 Pro Max 256GB Burgunder | NEU & OVP ⭐️",
@@ -15,7 +47,7 @@
    ],
    "ts": "2026-12-23",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 16:21",
+   "d": "Gestern, 16:21",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-iphone-18-pro-max-256gb-burgunder-neu-ovp-/3606490086-173-3409"
   },
   {
@@ -30,7 +62,7 @@
    ],
    "ts": "2026-12-23",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 13:24",
+   "d": "Gestern, 13:24",
    "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-pro-2tb-ssd-1-controller-wie-neu-ovp/3606357816-279-3409"
   },
   {
@@ -45,10 +77,8 @@
    ],
    "ts": "2026-12-22",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 17:07",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-nvidia-rtx-a4000-16gb-ddr6-4x-dp-grafikkarte/3549333303-225-3409",
-   "p_alt": "999 €",
-   "p_seit": "2026-12-02"
+   "d": "22.12.2026",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-nvidia-rtx-a4000-16gb-ddr6-4x-dp-grafikkarte/3549333303-225-3409"
   },
   {
    "id": "3467798668",
@@ -62,7 +92,7 @@
    ],
    "ts": "2026-12-22",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 17:06",
+   "d": "22.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/acemagic-lx15-pro-15-6-ryzen-3-16gb-512gb-ssd-win11-laptop/3467798668-278-3409"
   },
   {
@@ -225,21 +255,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-pro-256gb-orange-100-akku-apple-schutz-top-zustand/3601663007-173-3409"
   },
   {
-   "id": "3599889054",
-   "t": "Gaming-PC | i5-10400F | RX 6600 | 16GB RAM | 1,5TB SSD | RGB",
-   "p": "499 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87341bbe-fa7a-4a0a-a2b2-a41790dd47a2?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87341bbe-fa7a-4a0a-a2b2-a41790dd47a2?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2ba0812-1fdc-464c-a6dd-94ed95bb64e2?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/1676b63c-2a2e-49ab-8d5b-c3802fc9ef64?rule=$_59.AUTO"
-   ],
-   "ts": "2026-12-15",
-   "loc": "12099 Tempelhof",
-   "d": "15.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-pc-i5-10400f-rx-6600-16gb-ram-1-5tb-ssd-rgb/3599889054-228-3409"
-  },
-  {
    "id": "3599920291",
    "t": "Razer Blade Stealth 13 (2019) | i7 | 16GB RAM | 1TB SSD",
    "p": "389 €",
@@ -386,9 +401,7 @@
    "ts": "2026-12-08",
    "loc": "12099 Tempelhof",
    "d": "08.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/denon-dj-prime-4-4-deck-dj-system-magma-case-decksaver/3535403405-172-3409",
-   "p_alt": "1.599 €",
-   "p_seit": "2026-12-02"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/denon-dj-prime-4-4-deck-dj-system-magma-case-decksaver/3535403405-172-3409"
   },
   {
    "id": "3564360957",
@@ -555,9 +568,7 @@
    "ts": "2026-11-27",
    "loc": "12099 Tempelhof",
    "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409",
-   "p_alt": "2.049 €",
-   "p_seit": "2026-12-02"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409"
   },
   {
    "id": "3497963217",
@@ -642,38 +653,6 @@
    "loc": "12099 Tempelhof",
    "d": "25.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-shure-psm-300-p3tera-k3e-profi-in-ear-monitoring-/3523741277-172-3409"
-  },
-  {
-   "id": "3581383578",
-   "t": "⭐ iPhone Duo 256 GB Night Sky | 100% Akku | W. NEU | 11/2027 ⭐",
-   "p": "2.079 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8360bcb2-3b4f-44da-83eb-5158c1ff80f4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84e65ab5-acaf-431c-a1bf-5b407f6029c4?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41fff459-20e5-4e46-80ad-e4a7c302dbcb?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-24",
-   "loc": "12099 Tempelhof",
-   "d": "24.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409",
-   "p_alt": "2.129 €",
-   "p_seit": "2026-12-04"
-  },
-  {
-   "id": "3581230996",
-   "t": "⭐️ TOP ANGEBOT ⭐️ HP ELITEBOOK 6 G1i 16” NOTEBOOK AI PC",
-   "p": "999 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06dc6515-f88a-4e12-8186-d3282bf428e3?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06dc6515-f88a-4e12-8186-d3282bf428e3?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45f814be-db1f-45ff-86ba-5e58eb804334?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4559319-b152-4875-ad4b-481885e96cb7?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-24",
-   "loc": "12099 Tempelhof",
-   "d": "24.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-hp-elitebook-6-g1i-16-notebook-ai-pc/3581230996-278-3409"
   }
  ]
 }
