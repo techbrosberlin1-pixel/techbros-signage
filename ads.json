@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-24T16:56:44+00:00",
+ "generated": "2026-12-25T16:57:51+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 44,
  "ads": [
+  {
+   "id": "3582251123",
+   "t": "⭐️ TOP ANGEBOT ⭐️ APPLE WATCH ULTRA 2 ⭐️ ⚡ 49 MM | GPS + CELLULAR",
+   "p": "339 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f2fc674e-178e-4265-aa42-a51338f0d18a?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f2fc674e-178e-4265-aa42-a51338f0d18a?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7c13fcc6-a784-46b3-b6d3-93173a05c61d?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f797221-4ab9-41a5-99dd-1d0fda58051b?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-25",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 17:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-watch-ultra-2-49-mm-gps-cellular/3582251123-405-3409"
+  },
+  {
+   "id": "3523741277",
+   "t": "⭐️ SHURE PSM 300 P3TERA K3E – PROFI IN-EAR MONITORING ⭐️",
+   "p": "839 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/dea6968e-b5f1-4fc2-b88d-391b4543be97?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/dea6968e-b5f1-4fc2-b88d-391b4543be97?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffdd06be-147d-4483-987f-e437e479756d?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d58fd417-5fc0-4b3e-a132-473775e067e5?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-25",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 12:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-shure-psm-300-p3tera-k3e-profi-in-ear-monitoring-/3523741277-172-3409"
+  },
   {
    "id": "3581383578",
    "t": "⭐ iPhone Duo 256 GB Night Sky | 100% Akku | W. NEU | 11/2027 ⭐",
@@ -15,7 +45,7 @@
    ],
    "ts": "2026-12-24",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 14:08",
+   "d": "Gestern, 14:08",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409",
    "p_alt": "2.129 €",
    "p_seit": "2026-12-04"
@@ -32,7 +62,7 @@
    ],
    "ts": "2026-12-24",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 13:07",
+   "d": "Gestern, 13:07",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-hp-elitebook-6-g1i-16-notebook-ai-pc/3581230996-278-3409"
   },
   {
@@ -47,7 +77,7 @@
    ],
    "ts": "2026-12-23",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:21",
+   "d": "23.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-iphone-18-pro-max-256gb-burgunder-neu-ovp-/3606490086-173-3409"
   },
   {
@@ -62,7 +92,7 @@
    ],
    "ts": "2026-12-23",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 13:24",
+   "d": "23.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/sony-playstation-5-pro-2tb-ssd-1-controller-wie-neu-ovp/3606357816-279-3409"
   },
   {
@@ -623,36 +653,6 @@
    "loc": "12099 Tempelhof",
    "d": "25.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409"
-  },
-  {
-   "id": "3582251123",
-   "t": "⭐️ TOP ANGEBOT ⭐️ APPLE WATCH ULTRA 2 ⭐️ ⚡ 49 MM | GPS + CELLULAR",
-   "p": "339 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f2fc674e-178e-4265-aa42-a51338f0d18a?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f2fc674e-178e-4265-aa42-a51338f0d18a?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7c13fcc6-a784-46b3-b6d3-93173a05c61d?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f797221-4ab9-41a5-99dd-1d0fda58051b?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-25",
-   "loc": "12099 Tempelhof",
-   "d": "25.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-watch-ultra-2-49-mm-gps-cellular/3582251123-405-3409"
-  },
-  {
-   "id": "3523741277",
-   "t": "⭐️ SHURE PSM 300 P3TERA K3E – PROFI IN-EAR MONITORING ⭐️",
-   "p": "839 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/dea6968e-b5f1-4fc2-b88d-391b4543be97?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/dea6968e-b5f1-4fc2-b88d-391b4543be97?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffdd06be-147d-4483-987f-e437e479756d?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d58fd417-5fc0-4b3e-a132-473775e067e5?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-25",
-   "loc": "12099 Tempelhof",
-   "d": "25.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-shure-psm-300-p3tera-k3e-profi-in-ear-monitoring-/3523741277-172-3409"
   }
  ]
 }
