@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-25T16:57:51+00:00",
+ "generated": "2026-12-26T15:59:10+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 44,
  "ads": [
+  {
+   "id": "3523714790",
+   "t": "APPLE AIRPODS MAX ⚫ SPACE GRAU ⚫ LIGHTNING VERSION",
+   "p": "239 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8828b56-45f1-4a8e-b278-b920f179db60?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8828b56-45f1-4a8e-b278-b920f179db60?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/20/20cbe2b2-3611-4822-932c-8d022bb3d2d0?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f75aebc9-18d0-4776-b533-678820f7ac74?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-25",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 19:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409"
+  },
   {
    "id": "3582251123",
    "t": "⭐️ TOP ANGEBOT ⭐️ APPLE WATCH ULTRA 2 ⭐️ ⚡ 49 MM | GPS + CELLULAR",
@@ -15,7 +30,7 @@
    ],
    "ts": "2026-12-25",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 17:08",
+   "d": "Gestern, 17:08",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-watch-ultra-2-49-mm-gps-cellular/3582251123-405-3409"
   },
   {
@@ -30,7 +45,7 @@
    ],
    "ts": "2026-12-25",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 12:06",
+   "d": "Gestern, 12:06",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-shure-psm-300-p3tera-k3e-profi-in-ear-monitoring-/3523741277-172-3409"
   },
   {
@@ -45,10 +60,8 @@
    ],
    "ts": "2026-12-24",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 14:08",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409",
-   "p_alt": "2.129 €",
-   "p_seit": "2026-12-04"
+   "d": "24.12.2026",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-iphone-duo-256-gb-night-sky-100-akku-w-neu-11-2027-/3581383578-173-3409"
   },
   {
    "id": "3581230996",
@@ -62,7 +75,7 @@
    ],
    "ts": "2026-12-24",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 13:07",
+   "d": "24.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-hp-elitebook-6-g1i-16-notebook-ai-pc/3581230996-278-3409"
   },
   {
@@ -638,21 +651,6 @@
    "loc": "12099 Tempelhof",
    "d": "27.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-faire-preise-fuer-iphone-17-16-15-14-pro-max/3497960027-173-3409"
-  },
-  {
-   "id": "3523714790",
-   "t": "APPLE AIRPODS MAX ⚫ SPACE GRAU ⚫ LIGHTNING VERSION",
-   "p": "239 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8828b56-45f1-4a8e-b278-b920f179db60?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8828b56-45f1-4a8e-b278-b920f179db60?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/20/20cbe2b2-3611-4822-932c-8d022bb3d2d0?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f75aebc9-18d0-4776-b533-678820f7ac74?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-25",
-   "loc": "12099 Tempelhof",
-   "d": "25.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409"
   }
  ]
 }
