@@ -1,8 +1,47 @@
 {
- "generated": "2026-12-26T15:59:10+00:00",
+ "generated": "2026-12-27T16:45:28+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 44,
  "ads": [
+  {
+   "id": "3497963217",
+   "t": "Gaming Laptop Ankauf Berlin – Gaming Notebook verkaufen | Sofort",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b41183ac-75f4-4c7b-b135-08bd47714208?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b41183ac-75f4-4c7b-b135-08bd47714208?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-27",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 16:05",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-laptop-ankauf-berlin-gaming-notebook-verkaufen-sofort-/3497963217-278-3409"
+  },
+  {
+   "id": "3497961759",
+   "t": "MacBook Ankauf Berlin – MacBook verkaufen | Sofort Bargeld",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c2d5e6d-8cf8-487b-83e2-68b504c8fc78?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c2d5e6d-8cf8-487b-83e2-68b504c8fc78?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-27",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 14:05",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-ankauf-berlin-macbook-verkaufen-sofort-bargeld/3497961759-278-3409"
+  },
+  {
+   "id": "3497960027",
+   "t": "iPhone Ankauf – Faire Preise für iPhone 17, 16, 15, 14 & Pro Max",
+   "p": "VB",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0cf7ba2-97e4-49a6-86b6-86767f036c48?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0cf7ba2-97e4-49a6-86b6-86767f036c48?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-27",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 11:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-faire-preise-fuer-iphone-17-16-15-14-pro-max/3497960027-173-3409"
+  },
   {
    "id": "3523714790",
    "t": "APPLE AIRPODS MAX ⚫ SPACE GRAU ⚫ LIGHTNING VERSION",
@@ -15,7 +54,7 @@
    ],
    "ts": "2026-12-25",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 19:06",
+   "d": "25.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/apple-airpods-max-space-grau-lightning-version/3523714790-172-3409"
   },
   {
@@ -30,7 +69,7 @@
    ],
    "ts": "2026-12-25",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 17:08",
+   "d": "25.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-top-angebot-apple-watch-ultra-2-49-mm-gps-cellular/3582251123-405-3409"
   },
   {
@@ -45,7 +84,7 @@
    ],
    "ts": "2026-12-25",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 12:06",
+   "d": "25.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-shure-psm-300-p3tera-k3e-profi-in-ear-monitoring-/3523741277-172-3409"
   },
   {
@@ -612,45 +651,6 @@
    "loc": "12099 Tempelhof",
    "d": "27.11.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409"
-  },
-  {
-   "id": "3497963217",
-   "t": "Gaming Laptop Ankauf Berlin – Gaming Notebook verkaufen | Sofort",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b41183ac-75f4-4c7b-b135-08bd47714208?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b41183ac-75f4-4c7b-b135-08bd47714208?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-laptop-ankauf-berlin-gaming-notebook-verkaufen-sofort-/3497963217-278-3409"
-  },
-  {
-   "id": "3497961759",
-   "t": "MacBook Ankauf Berlin – MacBook verkaufen | Sofort Bargeld",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c2d5e6d-8cf8-487b-83e2-68b504c8fc78?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c2d5e6d-8cf8-487b-83e2-68b504c8fc78?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-ankauf-berlin-macbook-verkaufen-sofort-bargeld/3497961759-278-3409"
-  },
-  {
-   "id": "3497960027",
-   "t": "iPhone Ankauf – Faire Preise für iPhone 17, 16, 15, 14 & Pro Max",
-   "p": "VB",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0cf7ba2-97e4-49a6-86b6-86767f036c48?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0cf7ba2-97e4-49a6-86b6-86767f036c48?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-faire-preise-fuer-iphone-17-16-15-14-pro-max/3497960027-173-3409"
   }
  ]
 }
