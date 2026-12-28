@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-27T16:45:28+00:00",
+ "generated": "2026-12-28T20:28:37+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 44,
  "ads": [
+  {
+   "id": "3584634167",
+   "t": "Captiva Gaming-PC RTX 4090 | Ryzen 9 5950X | 32GB | 2TB | Wie neu",
+   "p": "3.499 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/855a7615-0b5b-485e-a5c0-b17e745e6cfe?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/855a7615-0b5b-485e-a5c0-b17e745e6cfe?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1ccb15ee-a364-4867-9125-c4a62ca96259?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd9399d0-08ae-4a2b-826d-4b13466c3a76?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-28",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 18:08",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/captiva-gaming-pc-rtx-4090-ryzen-9-5950x-32gb-2tb-wie-neu/3584634167-228-3409"
+  },
+  {
+   "id": "3526473270",
+   "t": "⭐️ SAMSUNG GALAXY WATCH6 CLASSIC 47MM ⭐️ NEU & VERSIEGELT ⭐️",
+   "p": "129 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcd21e20-77dd-40f8-89d1-7e71f3dcf1fc?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcd21e20-77dd-40f8-89d1-7e71f3dcf1fc?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62fdd086-7294-425e-8475-78ee53e86919?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33a0e6b9-8c6c-4ab3-96e4-b7e0fe73e6cc?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-28",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 16:06",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-galaxy-watch6-classic-47mm-neu-versiegelt-/3526473270-405-3409"
+  },
+  {
+   "id": "3554927971",
+   "t": "⭐ 2x Pioneer DJ CDJ-2000NXS ⭐ mit Transport-Case ⭐",
+   "p": "1.899 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7498aa7-d595-4c71-a9aa-fbc762c9e16d?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9f83ef6-24f3-4b66-8845-d7522979ae99?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-27",
+   "loc": "12099 Tempelhof",
+   "d": "Gestern, 18:07",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409"
+  },
   {
    "id": "3497963217",
    "t": "Gaming Laptop Ankauf Berlin – Gaming Notebook verkaufen | Sofort",
@@ -13,7 +58,7 @@
    ],
    "ts": "2026-12-27",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 16:05",
+   "d": "Gestern, 16:05",
    "url": "https://www.kleinanzeigen.de/s-anzeige/gaming-laptop-ankauf-berlin-gaming-notebook-verkaufen-sofort-/3497963217-278-3409"
   },
   {
@@ -26,7 +71,7 @@
    ],
    "ts": "2026-12-27",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 14:05",
+   "d": "Gestern, 14:05",
    "url": "https://www.kleinanzeigen.de/s-anzeige/macbook-ankauf-berlin-macbook-verkaufen-sofort-bargeld/3497961759-278-3409"
   },
   {
@@ -39,7 +84,7 @@
    ],
    "ts": "2026-12-27",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 11:06",
+   "d": "Gestern, 11:06",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-ankauf-faire-preise-fuer-iphone-17-16-15-14-pro-max/3497960027-173-3409"
   },
   {
@@ -606,51 +651,6 @@
    "loc": "12099 Tempelhof",
    "d": "01.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/samsung-odyssey-oled-g6-s27dg600su-27-zoll-qhd-360hz-top-zustand/3587735057-225-3409"
-  },
-  {
-   "id": "3526473270",
-   "t": "⭐️ SAMSUNG GALAXY WATCH6 CLASSIC 47MM ⭐️ NEU & VERSIEGELT ⭐️",
-   "p": "129 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcd21e20-77dd-40f8-89d1-7e71f3dcf1fc?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bcd21e20-77dd-40f8-89d1-7e71f3dcf1fc?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/62/62fdd086-7294-425e-8475-78ee53e86919?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/33a0e6b9-8c6c-4ab3-96e4-b7e0fe73e6cc?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-28",
-   "loc": "12099 Tempelhof",
-   "d": "28.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-galaxy-watch6-classic-47mm-neu-versiegelt-/3526473270-405-3409"
-  },
-  {
-   "id": "3584634167",
-   "t": "Captiva Gaming-PC RTX 4090 | Ryzen 9 5950X | 32GB | 2TB | Wie neu",
-   "p": "3.499 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/855a7615-0b5b-485e-a5c0-b17e745e6cfe?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/855a7615-0b5b-485e-a5c0-b17e745e6cfe?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1ccb15ee-a364-4867-9125-c4a62ca96259?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd9399d0-08ae-4a2b-826d-4b13466c3a76?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-28",
-   "loc": "12099 Tempelhof",
-   "d": "28.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/captiva-gaming-pc-rtx-4090-ryzen-9-5950x-32gb-2tb-wie-neu/3584634167-228-3409"
-  },
-  {
-   "id": "3554927971",
-   "t": "⭐ 2x Pioneer DJ CDJ-2000NXS ⭐ mit Transport-Case ⭐",
-   "p": "1.899 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/679e2d59-e816-4374-9fd8-0a31ec7c960c?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7498aa7-d595-4c71-a9aa-fbc762c9e16d?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9f83ef6-24f3-4b66-8845-d7522979ae99?rule=$_59.AUTO"
-   ],
-   "ts": "2026-11-27",
-   "loc": "12099 Tempelhof",
-   "d": "27.11.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-2x-pioneer-dj-cdj-2000nxs-mit-transport-case-/3554927971-172-3409"
   }
  ]
 }
