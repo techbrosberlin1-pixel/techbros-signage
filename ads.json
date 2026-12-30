@@ -1,8 +1,23 @@
 {
- "generated": "2026-12-29T17:39:00+00:00",
+ "generated": "2026-12-30T21:22:16+00:00",
  "source": "https://www.kleinanzeigen.de/s-bestandsliste.html?userId=150382420",
  "count": 45,
  "ads": [
+  {
+   "id": "3611547350",
+   "t": "⭐️ Apple iPhone Duo 512GB Night Sky | NEU | OVP | Apple-Schutz ⭐️",
+   "p": "2.199 €",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f35b6ca-230c-4838-a8b2-9bc2c6446dc0?rule=$_59.AUTO",
+   "imgs": [
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f35b6ca-230c-4838-a8b2-9bc2c6446dc0?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/1848e383-2551-4651-af65-c5b8c42398f1?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/51a59308-39d5-4df8-8cf8-3ad7f995beff?rule=$_59.AUTO"
+   ],
+   "ts": "2026-12-30",
+   "loc": "12099 Tempelhof",
+   "d": "Heute, 16:51",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-apple-iphone-duo-512gb-night-sky-neu-ovp-apple-schutz-/3611547350-173-3409"
+  },
   {
    "id": "3610520620",
    "t": "iPhone 17 Pro Max 256GB Cosmic Orange | 92% Akku | OVP",
@@ -15,7 +30,7 @@
    ],
    "ts": "2026-12-29",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 14:44",
+   "d": "Gestern, 14:44",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-17-pro-max-256gb-cosmic-orange-92-akku-ovp/3610520620-173-3409"
   },
   {
@@ -30,7 +45,7 @@
    ],
    "ts": "2026-12-29",
    "loc": "12099 Tempelhof",
-   "d": "Heute, 13:01",
+   "d": "Gestern, 13:01",
    "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-18-pro-max-512gb-glacier-wie-neu-100-akku-apple-sch/3610391707-173-3409"
   },
   {
@@ -45,7 +60,7 @@
    ],
    "ts": "2026-12-28",
    "loc": "12099 Tempelhof",
-   "d": "Gestern, 16:06",
+   "d": "28.12.2026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-samsung-galaxy-watch6-classic-47mm-neu-versiegelt-/3526473270-405-3409"
   },
   {
@@ -183,9 +198,9 @@
    "id": "3606490086",
    "t": "⭐️ Apple iPhone 18 Pro Max 256GB Burgunder | NEU & OVP ⭐️",
    "p": "1.449 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34b97a6b-da93-46e2-a18f-a1e0173914fe?rule=$_59.AUTO",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c73a10-e658-4b7a-8085-1d81a75a0dd1?rule=$_59.AUTO",
    "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34b97a6b-da93-46e2-a18f-a1e0173914fe?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c73a10-e658-4b7a-8085-1d81a75a0dd1?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/067deedb-110e-4055-8def-f7a10f210853?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b4760b92-5076-455b-ae65-87cbca0e7f6d?rule=$_59.AUTO"
    ],
@@ -354,21 +369,6 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/-lenovo-legion-pro-32ud-10-gaming-monitor-wie-neu-/3576409232-225-3409"
   },
   {
-   "id": "3602634731",
-   "t": "⭐️ MacBook Air M2 | 16GB RAM | 256GB SSD | 99% Akku ⭐️",
-   "p": "699 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00ec4d1a-36ec-44f3-8cc7-94920be92334?rule=$_59.AUTO",
-   "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00ec4d1a-36ec-44f3-8cc7-94920be92334?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a3ed24d3-beed-4486-a6a4-41473c6adfa3?rule=$_59.AUTO",
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7d81a9e0-8ff6-44ac-b7b1-a4e8a5e1137f?rule=$_59.AUTO"
-   ],
-   "ts": "2026-12-18",
-   "loc": "12099 Tempelhof",
-   "d": "18.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/-macbook-air-m2-16gb-ram-256gb-ssd-99-akku-/3602634731-278-3409"
-  },
-  {
    "id": "3575670366",
    "t": "⭐ TOP ANGEBOT ⭐ Apple AirPods Max 1. Generation | Creme",
    "p": "199 €",
@@ -508,7 +508,7 @@
   {
    "id": "3594783427",
    "t": "PlayStation 5 PS5 Disc Edition 825GB | 1 Controller | Top Zustand",
-   "p": "669 €",
+   "p": "599 €",
    "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a56822e-cf5c-466e-b69e-b58a1e533c36?rule=$_59.AUTO",
    "imgs": [
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a56822e-cf5c-466e-b69e-b58a1e533c36?rule=$_59.AUTO",
@@ -518,7 +518,9 @@
    "ts": "2026-12-09",
    "loc": "12099 Tempelhof",
    "d": "09.12.2026",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-ps5-disc-edition-825gb-1-controller-top-zustand/3594783427-279-3409"
+   "url": "https://www.kleinanzeigen.de/s-anzeige/playstation-5-ps5-disc-edition-825gb-1-controller-top-zustand/3594783427-279-3409",
+   "p_alt": "669 €",
+   "p_seit": "2026-12-30"
   },
   {
    "id": "3508870906",
@@ -553,9 +555,9 @@
    "id": "3564360957",
    "t": "Apple iPhone 18 Pro Max 512 GB Schwarz | Neu & Versiegelt",
    "p": "1.669 €",
-   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
+   "i": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed81af5a-8cd3-46e4-881c-6da534b1b0d8?rule=$_59.AUTO",
    "imgs": [
-    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f7ed7089-15a8-4929-a182-cc332c484f16?rule=$_59.AUTO",
+    "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed81af5a-8cd3-46e4-881c-6da534b1b0d8?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffaa9c33-5b0d-4e1e-adc4-5b5183f6f3b6?rule=$_59.AUTO",
     "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8aa9b29c-8c24-4245-9baf-37d42e15a9f1?rule=$_59.AUTO"
    ],
